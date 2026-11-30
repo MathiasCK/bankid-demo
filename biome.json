@@ -25,6 +25,26 @@
 			},
 			"security": {
 				"noDangerouslySetInnerHtml": "off"
+			},
+			"style": {
+				"noRestrictedImports": {
+					"level": "error",
+					"options": {
+						"patterns": [
+							{
+								"group": ["../**"],
+								"message": "Use the ~/ alias instead of a parent-relative import."
+							}
+						]
+					}
+				},
+				"useFilenamingConvention": {
+					"level": "error",
+					"options": {
+						"filenameCases": ["kebab-case"],
+						"requireAscii": true
+					}
+				}
 			}
 		}
 	},
