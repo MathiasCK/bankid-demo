@@ -1,7 +1,7 @@
 import "dotenv/config";
 import express from "express";
-import passport from "passport";
 import session from "express-session";
+import passport from "passport";
 import path from "path";
 import configurePassPortStrategy from "./auth";
 import routes from "./routes";
@@ -14,11 +14,11 @@ app.set("views", path.join(__dirname, "./views"));
 app.use("/", express.static(__dirname + "/views"));
 
 app.use(
-  session({
-    secret: process.env.SESSION_SECRET as string,
-    resave: false,
-    saveUninitialized: true,
-  }),
+	session({
+		secret: process.env.SESSION_SECRET as string,
+		resave: false,
+		saveUninitialized: true,
+	}),
 );
 
 app.use(passport.initialize());
@@ -29,5 +29,5 @@ app.use("/", routes);
 configurePassPortStrategy();
 
 app.listen(PORT, () => {
-  console.log(`App running on port ${PORT}`);
+	console.log(`App running on port ${PORT}`);
 });

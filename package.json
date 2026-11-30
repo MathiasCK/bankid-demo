@@ -6,7 +6,10 @@
 	"author": "Mathias Kolberg",
 	"license": "MIT",
 	"packageManager": "bun@1.2.16",
-	"workspaces": ["apps/*", "packages/*"],
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	],
 	"scripts": {
 		"dev": "turbo run dev",
 		"build": "turbo run build",

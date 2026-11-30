@@ -1,14 +1,14 @@
-import { Request, Response } from "express";
-import { NextFunction } from "connect";
+import type { NextFunction } from "connect";
+import type { Request, Response } from "express";
 
 export const checkIsAuthenticated = (
-  req: Request,
-  res: Response,
-  next: NextFunction,
+	req: Request,
+	res: Response,
+	next: NextFunction,
 ) => {
-  if (req.isAuthenticated()) {
-    return next();
-  }
+	if (req.isAuthenticated()) {
+		return next();
+	}
 
-  res.redirect("/");
+	res.redirect("/");
 };
