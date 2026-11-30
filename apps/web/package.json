@@ -6,7 +6,7 @@
 		"dev": "NODE_TLS_REJECT_UNAUTHORIZED=0 next dev --experimental-https",
 		"build": "next build",
 		"start": "next start",
-		"typecheck": "tsc --noEmit",
+		"typecheck": "next typegen && tsc --noEmit",
 		"db:migrate": "better-auth migrate --yes"
 	},
 	"dependencies": {
