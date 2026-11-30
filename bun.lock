@@ -15,6 +15,7 @@
       "dependencies": {
         "@bankid-demo/ui": "workspace:*",
         "@mckio/utils": "^0.4.0",
+        "@mrpc/core": "^0.5.0",
         "@t3-oss/env-core": "^0.13.11",
         "better-auth": "1.7.29",
         "better-sqlite3": "^13.2.0",
@@ -23,6 +24,7 @@
         "next": "16.4.6",
         "react": "19.3.1",
         "react-dom": "19.3.1",
+        "server-only": "^0.0.1",
         "zod": "^4.6.7",
       },
       "devDependencies": {
@@ -236,6 +238,8 @@
     "@mckio/utils": ["@mckio/utils@0.4.0", "", {}, "sha512-E/t+emoDg09qq5xlrvRQhBlBSCTucVZyjd5OH8XW2H7+zQA1SgmEaEJyNWyYZOH+arpZ7loCL1++3beDGKP1PQ=="],
 
     "@mrleebo/prisma-ast": ["@mrleebo/prisma-ast@0.13.1", "", { "dependencies": { "chevrotain": "^10.5.0", "lilconfig": "^2.1.0" } }, "sha512-XyroGQXcHrZdvmrGJvsA9KNeOOgGMg1Vg9OlheUsBOSKznLMDl+YChxbkboRHvtFYJEMRYmlV3uoo/njCw05iw=="],
+
+    "@mrpc/core": ["@mrpc/core@0.5.0", "", {}, "sha512-y73BMQrJcDvQqc7FcArgqS6w4yZorbhMXhpMVMf6vceol2Tj7OYu4tf7rdkLrQU8R5E4gL/p0B0s59wehG7JHQ=="],
 
     "@next/env": ["@next/env@16.4.6", "", {}, "sha512-SunBjJ6t+oBtecS3dTjdVuMhUogP5wD/vrGL5EVuQYM1iS4O5ilL51HkiJ3sPjMzRHiCChvr4dbaSJbR7F3lxA=="],
 
@@ -560,6 +564,8 @@
     "scheduler": ["scheduler@0.28.0", "", {}, "sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw=="],
 
     "semver": ["semver@7.8.6", "", { "bin": { "semver": "bin/semver.js" } }, "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw=="],
+
+    "server-only": ["server-only@0.0.1", "", {}, "sha512-qepMx2JxAa5jjfzxG79yPPq+8BuFToHd1hm7kI+Z4zAq1ftQiP7HcxMhDDItrbtwVeLg/cY2JnKnrcFkmiswNA=="],
 
     "set-cookie-parser": ["set-cookie-parser@3.2.3", "", {}, "sha512-bDO7NdAkLprNt3BNl3LAh0oVnOS5+WspzxOxiboo7vRIyTqj2pvFmNWYEFynSGQgpJ+7yG/9nc/aSG20UDBUpg=="],
 
