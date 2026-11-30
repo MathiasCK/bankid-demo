@@ -1,16 +1,11 @@
-import type { Metadata } from "next";
-import type { PropsWithChildren } from "react";
+import { Providers } from "~/app/providers";
 import "~/styles/globals.css";
 
-export const metadata: Metadata = {
-	title: "BankID Demo",
-	description:
-		"Norwegian BankID authentication with Next.js, Better Auth and Criipto.",
-};
-
-const RootLayout = ({ children }: PropsWithChildren) => (
+const RootLayout = ({ children }: LayoutProps<"/">) => (
 	<html lang="nb">
-		<body className="min-h-dvh antialiased">{children}</body>
+		<body className="min-h-dvh antialiased">
+			<Providers>{children}</Providers>
+		</body>
 	</html>
 );
 
