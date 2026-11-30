@@ -4,16 +4,43 @@
 	"tasks": {
 		"build": {
 			"dependsOn": ["^build"],
-			"outputs": [".next/**", "!.next/cache/**", "dist/**"]
+			"outputs": [".next/**", "!.next/cache/**", "dist/**"],
+			"env": [
+				"BETTER_AUTH_SECRET",
+				"BETTER_AUTH_URL",
+				"CRIIPTO_DOMAIN",
+				"CRIIPTO_CLIENT_ID",
+				"CRIIPTO_CLIENT_SECRET",
+				"DATABASE_PATH",
+				"SKIP_ENV_VALIDATION"
+			]
 		},
 		"dev": {
 			"cache": false,
-			"persistent": true
+			"persistent": true,
+			"env": [
+				"BETTER_AUTH_SECRET",
+				"BETTER_AUTH_URL",
+				"CRIIPTO_DOMAIN",
+				"CRIIPTO_CLIENT_ID",
+				"CRIIPTO_CLIENT_SECRET",
+				"DATABASE_PATH",
+				"SKIP_ENV_VALIDATION"
+			]
 		},
 		"start": {
 			"dependsOn": ["build"],
 			"cache": false,
-			"persistent": true
+			"persistent": true,
+			"env": [
+				"BETTER_AUTH_SECRET",
+				"BETTER_AUTH_URL",
+				"CRIIPTO_DOMAIN",
+				"CRIIPTO_CLIENT_ID",
+				"CRIIPTO_CLIENT_SECRET",
+				"DATABASE_PATH",
+				"SKIP_ENV_VALIDATION"
+			]
 		},
 		"typecheck": {
 			"dependsOn": ["^build"]
